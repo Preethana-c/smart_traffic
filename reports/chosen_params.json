@@ -1,0 +1,18 @@
+{
+  "5": {
+    "max_depth": null,
+    "min_samples_leaf": 5
+  },
+  "15": {
+    "max_depth": 12,
+    "min_samples_leaf": 5
+  },
+  "30": {
+    "max_depth": 12,
+    "min_samples_leaf": 2
+  },
+  "60": {
+    "max_depth": 12,
+    "min_samples_leaf": 5
+  }
+}

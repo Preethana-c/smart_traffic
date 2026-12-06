@@ -1,0 +1,25 @@
+horizon_min,model,features,MAE,RMSE,R2,WAPE_%
+5,Linear Regression,calendar only,17.335,23.819,0.646,25.076
+5,Random Forest,calendar only,7.638,10.505,0.931,11.048
+5,Linear Regression,lags only,7.582,10.322,0.934,10.967
+5,Random Forest,lags only,7.066,9.616,0.942,10.221
+5,Linear Regression,lags + calendar,7.46,10.16,0.936,10.791
+5,Random Forest,lags + calendar,6.592,8.995,0.95,9.535
+15,Linear Regression,calendar only,17.354,23.842,0.644,25.041
+15,Random Forest,calendar only,7.622,10.468,0.931,10.998
+15,Linear Regression,lags only,9.79,13.178,0.891,14.126
+15,Random Forest,lags only,8.014,11.081,0.923,11.564
+15,Linear Regression,lags + calendar,9.242,12.596,0.901,13.335
+15,Random Forest,lags + calendar,6.884,9.485,0.944,9.933
+30,Linear Regression,calendar only,17.379,23.874,0.641,24.983
+30,Random Forest,calendar only,7.736,10.601,0.929,11.12
+30,Linear Regression,lags only,12.772,17.236,0.813,18.359
+30,Random Forest,lags only,8.779,12.357,0.904,12.62
+30,Linear Regression,lags + calendar,11.351,15.609,0.847,16.317
+30,Random Forest,lags + calendar,7.089,9.897,0.938,10.191
+60,Linear Regression,calendar only,17.414,23.923,0.635,24.84
+60,Random Forest,calendar only,7.68,10.529,0.929,10.955
+60,Linear Regression,lags only,18.617,24.047,0.631,26.556
+60,Random Forest,lags only,10.247,14.146,0.872,14.617
+60,Linear Regression,lags + calendar,14.701,19.587,0.755,20.97
+60,Random Forest,lags + calendar,7.296,10.072,0.935,10.407
